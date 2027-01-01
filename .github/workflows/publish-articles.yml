@@ -1,6 +1,14 @@
 name: Publish Articles
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "posts/**"
+      - "pages/**"
+      - "scripts/**"
+      - ".github/workflows/publish-articles.yml"
+      - "CNAME"
   schedule:
     - cron: "*/15 * * * *"
   workflow_dispatch:
@@ -16,7 +24,7 @@ jobs:
       contents: read
       pages: read
     steps:
-      - name: Check out language website source
+      - name: Check out Indonesian website source
         uses: actions/checkout@v4
 
       - name: Set up Node.js
@@ -24,19 +32,13 @@ jobs:
         with:
           node-version: 22
 
-      - name: Clone public article source
-        run: git clone --depth 1 https://github.com/pipheroes/pipheroes-blog.git /tmp/pipheroes-blog
-
-      - name: Build id articles
-        working-directory: /tmp/pipheroes-blog
-        run: |
-          npm install --no-audit --no-fund
-          npm run build:id
+      - name: Build Indonesian posts and pages
+        run: node scripts/build.js
 
       - name: Prepare Pages output
         run: |
           mkdir -p publish
-          cp -a "/tmp/pipheroes-blog/dist/id/." publish/
+          cp -a dist/. publish/
           if [ -f CNAME ]; then cp CNAME publish/CNAME; fi
           touch publish/.nojekyll
 
