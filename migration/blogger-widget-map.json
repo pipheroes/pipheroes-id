@@ -1,0 +1,939 @@
+{
+  "source": "pipheroes-blog/migration/id/theme-layouts.xml",
+  "sourceSha": "f96200b116cf6790a90cd25914d417a93bd36dff",
+  "widgetCount": 60,
+  "sectionCount": 31,
+  "sections": [
+    {
+      "id": "sora-panel",
+      "name": "Theme Options",
+      "widgets": [
+        "LinkList71"
+      ]
+    },
+    {
+      "id": "header-logo",
+      "name": "Header Logo",
+      "widgets": [
+        "Header1"
+      ]
+    },
+    {
+      "id": "parallax-menu",
+      "name": "Scrolling Menu",
+      "widgets": [
+        "LinkList1"
+      ]
+    },
+    {
+      "id": "main-menu",
+      "name": "Main Menu",
+      "widgets": [
+        "LinkList74"
+      ]
+    },
+    {
+      "id": "main-intro",
+      "name": "Main Intro",
+      "widgets": [
+        "Image1",
+        "HTML100"
+      ]
+    },
+    {
+      "id": "serv-tile",
+      "name": "Service List",
+      "widgets": [
+        "Image6",
+        "Image7",
+        "Image8",
+        "Image81"
+      ]
+    },
+    {
+      "id": "head-text6",
+      "name": "Headline Text 01",
+      "widgets": [
+        "Text56"
+      ]
+    },
+    {
+      "id": "counter-image-nav",
+      "name": "Featured Image",
+      "widgets": [
+        "Image145"
+      ]
+    },
+    {
+      "id": "head-text49",
+      "name": "Headline Text 02",
+      "widgets": [
+        "Text48"
+      ]
+    },
+    {
+      "id": "counter-bar-nav",
+      "name": "Achievements",
+      "widgets": [
+        "Image80",
+        "Image47",
+        "Image62",
+        "Image73"
+      ]
+    },
+    {
+      "id": "intro-services-left",
+      "name": "Info Box 1",
+      "widgets": [
+        "Image31"
+      ]
+    },
+    {
+      "id": "intro-service-center",
+      "name": "Info Box 2",
+      "widgets": [
+        "Image32"
+      ]
+    },
+    {
+      "id": "intro-services-right",
+      "name": "Info Box 3",
+      "widgets": [
+        "Image34"
+      ]
+    },
+    {
+      "id": "bck-hidden-widget",
+      "name": "Background Widget",
+      "widgets": [
+        "Image26"
+      ]
+    },
+    {
+      "id": "counter-image-nav-new",
+      "name": "Author Image",
+      "widgets": [
+        "Image13"
+      ]
+    },
+    {
+      "id": "head-text4",
+      "name": "Headline Text 03",
+      "widgets": [
+        "Text4"
+      ]
+    },
+    {
+      "id": "featured-posts",
+      "name": "Grid Post Section",
+      "widgets": [
+        "HTML10"
+      ]
+    },
+    {
+      "id": "head-text2",
+      "name": "Headline Text 04",
+      "widgets": [
+        "Text2"
+      ]
+    },
+    {
+      "id": "featured-posts-1",
+      "name": "Featured Posts",
+      "widgets": [
+        "HTML5"
+      ]
+    },
+    {
+      "id": "head-text5",
+      "name": "Headline Text 05",
+      "widgets": [
+        "Text5"
+      ]
+    },
+    {
+      "id": "testimonial",
+      "name": "Main Testimonials",
+      "widgets": [
+        "Image14",
+        "Image15",
+        "Image16",
+        "Image17"
+      ]
+    },
+    {
+      "id": "intro-services-center1",
+      "name": "Info Box 4",
+      "widgets": [
+        "Image21"
+      ]
+    },
+    {
+      "id": "intro-brand",
+      "name": "Brand Logos",
+      "widgets": [
+        "LinkList78"
+      ]
+    },
+    {
+      "id": "head-text1",
+      "name": "Headline Text 06",
+      "widgets": [
+        "Text1"
+      ]
+    },
+    {
+      "id": "main",
+      "name": "Main Posts",
+      "widgets": [
+        "Blog1"
+      ]
+    },
+    {
+      "id": "sidebar",
+      "name": "Sidebar Right",
+      "widgets": [
+        "HTML9",
+        "HTML8",
+        "Label3",
+        "HTML6",
+        "PopularPosts1",
+        "HTML7",
+        "HTML2",
+        "Label1",
+        "ReportAbuse1",
+        "FeaturedPost1",
+        "BlogSearch1",
+        "BlogArchive1",
+        "BlogSearch2",
+        "Profile1",
+        "AdSense1",
+        "AdSense2",
+        "PageList1",
+        "HTML1"
+      ]
+    },
+    {
+      "id": "footer-sec1",
+      "name": "Section (Left)",
+      "widgets": [
+        "HTML11",
+        "HTML4"
+      ]
+    },
+    {
+      "id": "footer-sec2",
+      "name": "Section (Center)",
+      "widgets": [
+        "Label15",
+        "Label25"
+      ]
+    },
+    {
+      "id": "footer-sec3",
+      "name": "Section (Right)",
+      "widgets": [
+        "HTML3"
+      ]
+    },
+    {
+      "id": "menu-footer",
+      "name": "Menu Footer",
+      "widgets": [
+        "LinkList76"
+      ]
+    },
+    {
+      "id": "hidden-widgets",
+      "name": "",
+      "widgets": [
+        "ContactForm1"
+      ]
+    }
+  ],
+  "widgets": [
+    {
+      "id": "LinkList71",
+      "type": "LinkList",
+      "title": "Default Variables",
+      "settings": [
+        "sorting",
+        "text-1",
+        "link-1",
+        "text-0",
+        "link-2",
+        "link-0",
+        "text-2"
+      ]
+    },
+    {
+      "id": "Header1",
+      "type": "Header",
+      "title": "Pipheroes | Rebate Trading (Header)",
+      "settings": [
+        "displayHeight",
+        "sectionWidth",
+        "useImage",
+        "shrinkToFit",
+        "imagePlacement",
+        "displayWidth"
+      ]
+    },
+    {
+      "id": "LinkList1",
+      "type": "LinkList",
+      "title": "Menu",
+      "settings": [
+        "link-3",
+        "sorting",
+        "link-4",
+        "text-1",
+        "link-1",
+        "text-0",
+        "link-2",
+        "text-3",
+        "link-0",
+        "text-2",
+        "text-4"
+      ]
+    },
+    {
+      "id": "LinkList74",
+      "type": "LinkList",
+      "title": "Menu Widget",
+      "settings": [
+        "link-5",
+        "link-6",
+        "link-3",
+        "link-4",
+        "text-1",
+        "text-0",
+        "text-3",
+        "text-2",
+        "text-5",
+        "text-4",
+        "text-6",
+        "sorting",
+        "link-1",
+        "link-2",
+        "link-0"
+      ]
+    },
+    {
+      "id": "Image1",
+      "type": "Image",
+      "title": "Dapatkan Rebate dari Setiap Transaksi Trading Anda",
+      "settings": [
+        "displayUrl",
+        "displayHeight",
+        "sectionWidth",
+        "shrinkToFit",
+        "displayWidth",
+        "link",
+        "caption"
+      ]
+    },
+    {
+      "id": "HTML100",
+      "type": "HTML",
+      "title": "Image Background (True/False)",
+      "settings": [
+        "content"
+      ]
+    },
+    {
+      "id": "Image6",
+      "type": "Image",
+      "title": "Mulai Trading",
+      "settings": [
+        "displayUrl",
+        "displayHeight",
+        "sectionWidth",
+        "shrinkToFit",
+        "displayWidth",
+        "link",
+        "caption"
+      ]
+    },
+    {
+      "id": "Image7",
+      "type": "Image",
+      "title": "Pilih Broker",
+      "settings": [
+        "displayUrl",
+        "displayHeight",
+        "sectionWidth",
+        "shrinkToFit",
+        "displayWidth",
+        "link",
+        "caption"
+      ]
+    },
+    {
+      "id": "Image8",
+      "type": "Image",
+      "title": "Dapatkan Rebate",
+      "settings": [
+        "displayUrl",
+        "displayHeight",
+        "sectionWidth",
+        "shrinkToFit",
+        "displayWidth",
+        "link",
+        "caption"
+      ]
+    },
+    {
+      "id": "Image81",
+      "type": "Image",
+      "title": "Temukan Informasi",
+      "settings": [
+        "displayUrl",
+        "displayHeight",
+        "sectionWidth",
+        "shrinkToFit",
+        "displayWidth",
+        "link",
+        "caption"
+      ]
+    },
+    {
+      "id": "Text56",
+      "type": "Text",
+      "title": "Membantu Trader Mendapatkan Rebate dan Informasi Broker Terpercaya",
+      "settings": [
+        "content"
+      ]
+    },
+    {
+      "id": "Image145",
+      "type": "Image",
+      "title": "Leave Blank",
+      "settings": [
+        "displayUrl",
+        "displayHeight",
+        "sectionWidth",
+        "shrinkToFit",
+        "displayWidth",
+        "link",
+        "caption"
+      ]
+    },
+    {
+      "id": "Text48",
+      "type": "Text",
+      "title": "X",
+      "settings": [
+        "content"
+      ]
+    },
+    {
+      "id": "Image80",
+      "type": "Image",
+      "title": "1458",
+      "settings": [
+        "displayUrl",
+        "displayHeight",
+        "sectionWidth",
+        "shrinkToFit",
+        "displayWidth",
+        "link",
+        "caption"
+      ]
+    },
+    {
+      "id": "Image47",
+      "type": "Image",
+      "title": "1247",
+      "settings": [
+        "displayUrl",
+        "displayHeight",
+        "sectionWidth",
+        "shrinkToFit",
+        "displayWidth",
+        "link",
+        "caption"
+      ]
+    },
+    {
+      "id": "Image62",
+      "type": "Image",
+      "title": "1763",
+      "settings": [
+        "displayUrl",
+        "displayHeight",
+        "sectionWidth",
+        "shrinkToFit",
+        "displayWidth",
+        "link",
+        "caption"
+      ]
+    },
+    {
+      "id": "Image73",
+      "type": "Image",
+      "title": "1763",
+      "settings": [
+        "displayUrl",
+        "displayHeight",
+        "sectionWidth",
+        "shrinkToFit",
+        "displayWidth",
+        "link",
+        "caption"
+      ]
+    },
+    {
+      "id": "Image31",
+      "type": "Image",
+      "title": "Pager Games",
+      "settings": [
+        "displayUrl",
+        "displayHeight",
+        "sectionWidth",
+        "shrinkToFit",
+        "displayWidth",
+        "link",
+        "caption"
+      ]
+    },
+    {
+      "id": "Image32",
+      "type": "Image",
+      "title": "Pager Team",
+      "settings": [
+        "displayUrl",
+        "displayHeight",
+        "sectionWidth",
+        "shrinkToFit",
+        "displayWidth",
+        "link",
+        "caption"
+      ]
+    },
+    {
+      "id": "Image34",
+      "type": "Image",
+      "title": "Help Center",
+      "settings": [
+        "displayUrl",
+        "displayHeight",
+        "sectionWidth",
+        "shrinkToFit",
+        "displayWidth",
+        "link",
+        "caption"
+      ]
+    },
+    {
+      "id": "Image26",
+      "type": "Image",
+      "title": "Leave Blank",
+      "settings": [
+        "displayUrl",
+        "displayHeight",
+        "sectionWidth",
+        "shrinkToFit",
+        "displayWidth",
+        "link",
+        "caption"
+      ]
+    },
+    {
+      "id": "Image13",
+      "type": "Image",
+      "title": "Leave Blank",
+      "settings": [
+        "displayUrl",
+        "displayHeight",
+        "sectionWidth",
+        "shrinkToFit",
+        "displayWidth",
+        "link",
+        "caption"
+      ]
+    },
+    {
+      "id": "Text4",
+      "type": "Text",
+      "title": "Mengapa Menggunakan Program Rebate?",
+      "settings": [
+        "content"
+      ]
+    },
+    {
+      "id": "HTML10",
+      "type": "HTML",
+      "title": "Most Popular Products",
+      "settings": [
+        "content"
+      ]
+    },
+    {
+      "id": "Text2",
+      "type": "Text",
+      "title": "💰 Dapatkan Cashback dari Trading Anda",
+      "settings": [
+        "content"
+      ]
+    },
+    {
+      "id": "HTML5",
+      "type": "HTML",
+      "title": "Recent, Random or Label",
+      "settings": [
+        "content"
+      ]
+    },
+    {
+      "id": "Text5",
+      "type": "Text",
+      "title": "What People say about Pager",
+      "settings": [
+        "content"
+      ]
+    },
+    {
+      "id": "Image14",
+      "type": "Image",
+      "title": "Richard Roe",
+      "settings": [
+        "displayUrl",
+        "displayHeight",
+        "sectionWidth",
+        "shrinkToFit",
+        "displayWidth",
+        "link",
+        "caption"
+      ]
+    },
+    {
+      "id": "Image15",
+      "type": "Image",
+      "title": "Janie Doe",
+      "settings": [
+        "displayUrl",
+        "displayHeight",
+        "sectionWidth",
+        "shrinkToFit",
+        "displayWidth",
+        "link",
+        "caption"
+      ]
+    },
+    {
+      "id": "Image16",
+      "type": "Image",
+      "title": "Katie Fox",
+      "settings": [
+        "displayUrl",
+        "displayHeight",
+        "sectionWidth",
+        "shrinkToFit",
+        "displayWidth",
+        "link",
+        "caption"
+      ]
+    },
+    {
+      "id": "Image17",
+      "type": "Image",
+      "title": "Melisa Edwards",
+      "settings": [
+        "displayUrl",
+        "displayHeight",
+        "sectionWidth",
+        "shrinkToFit",
+        "displayWidth",
+        "link",
+        "caption"
+      ]
+    },
+    {
+      "id": "Image21",
+      "type": "Image",
+      "title": "Bagaimana Rebate Bekerja?",
+      "settings": [
+        "displayUrl",
+        "displayHeight",
+        "sectionWidth",
+        "shrinkToFit",
+        "displayWidth",
+        "link",
+        "caption"
+      ]
+    },
+    {
+      "id": "LinkList78",
+      "type": "LinkList",
+      "title": "Brand Logos",
+      "settings": [
+        "link-3",
+        "sorting",
+        "link-4",
+        "text-1",
+        "link-1",
+        "text-0",
+        "link-2",
+        "text-3",
+        "link-0",
+        "text-2",
+        "text-4"
+      ]
+    },
+    {
+      "id": "Text1",
+      "type": "Text",
+      "title": "Artikel Terbaru",
+      "settings": [
+        "content"
+      ]
+    },
+    {
+      "id": "Blog1",
+      "type": "Blog",
+      "title": "Postingan Blog",
+      "settings": [
+        "showDateHeader",
+        "commentLabel",
+        "showShareButtons",
+        "authorLabel",
+        "showCommentLink",
+        "postLocationLabel",
+        "showAuthor",
+        "style.unittype",
+        "showAuthorProfile",
+        "style.layout",
+        "showLabels",
+        "showLocation",
+        "postLabelsLabel",
+        "showTimestamp",
+        "postsPerAd",
+        "showBacklinks",
+        "showInlineAds",
+        "showReactions"
+      ]
+    },
+    {
+      "id": "HTML9",
+      "type": "HTML",
+      "title": "🧮 Tools Trading",
+      "settings": [
+        "content"
+      ]
+    },
+    {
+      "id": "HTML8",
+      "type": "HTML",
+      "title": "",
+      "settings": [
+        "content"
+      ]
+    },
+    {
+      "id": "Label3",
+      "type": "Label",
+      "title": "Jelajahi Topik",
+      "settings": [
+        "sorting",
+        "display",
+        "showType",
+        "showFreqNumbers"
+      ]
+    },
+    {
+      "id": "HTML6",
+      "type": "HTML",
+      "title": "",
+      "settings": [
+        "content"
+      ]
+    },
+    {
+      "id": "PopularPosts1",
+      "type": "PopularPosts",
+      "title": "Popular Posts",
+      "settings": [
+        "numItemsToShow",
+        "showThumbnails",
+        "showSnippets",
+        "timeRange"
+      ]
+    },
+    {
+      "id": "HTML7",
+      "type": "HTML",
+      "title": "Design",
+      "settings": [
+        "content"
+      ]
+    },
+    {
+      "id": "HTML2",
+      "type": "HTML",
+      "title": "Subscribe Us",
+      "settings": [
+        "content"
+      ]
+    },
+    {
+      "id": "Label1",
+      "type": "Label",
+      "title": "Categories",
+      "settings": []
+    },
+    {
+      "id": "ReportAbuse1",
+      "type": "ReportAbuse",
+      "title": "",
+      "settings": []
+    },
+    {
+      "id": "FeaturedPost1",
+      "type": "FeaturedPost",
+      "title": "",
+      "settings": [
+        "showSnippet",
+        "showPostTitle",
+        "showFirstImage",
+        "useMostRecentPost"
+      ]
+    },
+    {
+      "id": "BlogSearch1",
+      "type": "BlogSearch",
+      "title": "Cari Blog Ini",
+      "settings": []
+    },
+    {
+      "id": "BlogArchive1",
+      "type": "BlogArchive",
+      "title": "",
+      "settings": [
+        "showStyle",
+        "yearPattern",
+        "showWeekEnd",
+        "monthPattern",
+        "dayPattern",
+        "weekPattern",
+        "chronological",
+        "showPosts",
+        "frequency"
+      ]
+    },
+    {
+      "id": "BlogSearch2",
+      "type": "BlogSearch",
+      "title": "Cari Blog Ini",
+      "settings": []
+    },
+    {
+      "id": "Profile1",
+      "type": "Profile",
+      "title": "Mengenai Saya",
+      "settings": [
+        "showaboutme",
+        "showlocation"
+      ]
+    },
+    {
+      "id": "AdSense1",
+      "type": "AdSense",
+      "title": "",
+      "settings": []
+    },
+    {
+      "id": "AdSense2",
+      "type": "AdSense",
+      "title": "",
+      "settings": []
+    },
+    {
+      "id": "PageList1",
+      "type": "PageList",
+      "title": "",
+      "settings": [
+        "pageListJson",
+        "homeTitle"
+      ]
+    },
+    {
+      "id": "HTML1",
+      "type": "HTML",
+      "title": "Old",
+      "settings": [
+        "content"
+      ]
+    },
+    {
+      "id": "HTML11",
+      "type": "HTML",
+      "title": "🧮 Tools Trading",
+      "settings": [
+        "content"
+      ]
+    },
+    {
+      "id": "HTML4",
+      "type": "HTML",
+      "title": "Artikel Terbaru",
+      "settings": [
+        "content"
+      ]
+    },
+    {
+      "id": "Label15",
+      "type": "Label",
+      "title": "Categories",
+      "settings": []
+    },
+    {
+      "id": "Label25",
+      "type": "Label",
+      "title": "Tags",
+      "settings": [
+        "sorting",
+        "display",
+        "showType",
+        "showFreqNumbers"
+      ]
+    },
+    {
+      "id": "HTML3",
+      "type": "HTML",
+      "title": "Recent in Design",
+      "settings": [
+        "content"
+      ]
+    },
+    {
+      "id": "LinkList76",
+      "type": "LinkList",
+      "title": "Menu Footer Widget",
+      "settings": [
+        "link-3",
+        "sorting",
+        "text-1",
+        "link-1",
+        "text-0",
+        "link-2",
+        "text-3",
+        "link-0",
+        "text-2"
+      ]
+    },
+    {
+      "id": "ContactForm1",
+      "type": "ContactForm",
+      "title": "Contact form",
+      "settings": []
+    }
+  ],
+  "adaptationNotes": {
+    "Blogger runtime": "Replaced with static HTML/CSS/JavaScript equivalents; no Blogger runtime dependency.",
+    "AdSense": "Slots retained in inventory but not rendered until valid publisher configuration is supplied.",
+    "ContactForm": "Blogger-backed form cannot submit on static hosting; retained in inventory and represented by a contact placeholder.",
+    "Hidden widgets": "Preserved in inventory; non-visual utility widgets are not rendered as visible sections.",
+    "Duplicate search widgets": "Consolidated into accessible search controls."
+  }
+}
