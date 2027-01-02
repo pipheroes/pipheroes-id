@@ -48,7 +48,7 @@ function extensionFor(response, sourceUrl) {
   if (/^\.(jpg|jpeg|png|webp|gif|svg|avif)$/.test(pathnameExtension)) {
     return pathnameExtension === ".jpeg" ? ".jpg" : pathnameExtension;
   }
-  throw new Error(\`Unsupported image content type for \${sourceUrl}: \${contentType || "missing"}\`);
+  throw new Error("Unsupported image content type for " + sourceUrl + ": " + (contentType || "missing"));
 }
 
 await collectFiles(root);
@@ -73,23 +73,23 @@ for (const sourceUrl of urls) {
     signal: AbortSignal.timeout(30000),
   });
   if (!response.ok) {
-    throw new Error(\`Image download failed (\${response.status}) for \${sourceUrl}\`);
+    throw new Error("Image download failed (" + response.status + ") for " + sourceUrl);
   }
 
   const contentType = (response.headers.get("content-type") || "").toLowerCase();
   if (!contentType.startsWith("image/")) {
-    throw new Error(\`Remote asset is not an image (\${contentType || "unknown"}): \${sourceUrl}\`);
+    throw new Error("Remote asset is not an image (" + (contentType || "unknown") + "): " + sourceUrl);
   }
 
   const bytes = Buffer.from(await response.arrayBuffer());
   if (bytes.length < 100 || bytes.length > 15 * 1024 * 1024) {
-    throw new Error(\`Image size is invalid (\${bytes.length} bytes): \${sourceUrl}\`);
+    throw new Error("Image size is invalid (" + bytes.length + " bytes): " + sourceUrl);
   }
 
   const extension = extensionFor(response, sourceUrl);
   const digest = createHash("sha256").update(sourceUrl).digest("hex").slice(0, 16);
-  const filename = \`blogger-\${digest}\${extension}\`;
-  const relativePath = \`/assets/images/\${filename}\`;
+  const filename = "blogger-" + digest + extension;
+  const relativePath = "/assets/images/" + filename;
   await fs.writeFile(path.join(imageDirectory, filename), bytes);
   replacements.set(sourceUrl, relativePath);
 }
@@ -107,11 +107,11 @@ for (const file of sourceFiles) {
   const content = await fs.readFile(file, "utf8");
   for (const match of content.matchAll(/https?:\/\/[^"'()\s<>]+/g)) {
     if (isBloggerAsset(match[0])) {
-      remaining.push(\`\${path.relative(root, file)}: \${match[0]}\`);
+      remaining.push(path.relative(root, file) + ": " + match[0]);
     }
   }
 }
 if (remaining.length) {
-  throw new Error(\`Blogger image URLs remain after localization:\n\${remaining.join("\n")}\`);
+  throw new Error("Blogger image URLs remain after localization:\n" + remaining.join("\n"));
 }
-console.log(\`Localized \${replacements.size} Blogger images across \${sourceFiles.length} HTML/CSS files.\`);
+console.log("Localized " + replacements.size + " Blogger images across " + sourceFiles.length + " HTML/CSS files.");
