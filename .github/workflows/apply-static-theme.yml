@@ -19,12 +19,14 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
       - name: Apply shared theme to static pages
         run: node scripts/apply-static-theme.mjs
-      - name: Commit themed pages
+      - name: Download and localize Blogger images
+        run: node scripts/vendor-blogger-images.mjs
+      - name: Commit generated theme and local image assets
         run: |
           if [[ -n "$(git status --porcelain)" ]]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add '*.html'
-            git commit -m "Apply shared Indonesian static theme"
+            git add -A
+            git commit -m "Apply static theme and vendor Blogger images"
             git push
           fi
