@@ -4,3 +4,22 @@
 @media(max-width:600px){.bw-section{padding:44px 0}.bw-container{width:calc(100% - 30px)}.bw-stats{grid-template-columns:repeat(2,1fr)}.bw-stats div:nth-child(2){border-right:0}.bw-info-grid,.bw-feature-grid,.bw-sidebar,.bw-posts .ph-index-grid{grid-template-columns:1fr}.bw-testimonial-slots{grid-template-columns:1fr}.bw-split{gap:24px}.bw-brand-list{gap:22px}.bw-brand-list img{max-width:120px}}
 
 .bw-scroll-menu{overflow:hidden;background:#151f39;color:#fff}.bw-scroll-track{display:flex;justify-content:center;gap:34px;min-width:max-content;padding:10px 24px}.bw-scroll-track a{color:#fff;text-decoration:none;font-size:12px;font-weight:600}.bw-scroll-track a:hover{color:#9bb8ff}.bw-languages{display:flex;gap:12px;margin-top:16px}.bw-languages a{color:#0055ff;font-size:12px;font-weight:700;text-decoration:none}
+
+/* Functional widget states and keyboard-visible focus. */
+.bw-sidebar [hidden],
+.ph-index-card[hidden] { display: none !important; }
+.bw-search-status { min-height: 1.4em; margin: 7px 0 0; color: #777; font-size: 11px; }
+.bw-sidebar small { display: block; margin-top: 8px; color: #888; font-size: 10px; line-height: 1.5; }
+.bw-sidebar a:focus-visible,
+.bw-scroll-track a:focus-visible,
+.bw-button:focus-visible {
+  outline: 3px solid #8db0ff;
+  outline-offset: 3px;
+}
+.bw-sidebar [data-ph-label-list],
+.bw-sidebar [data-ph-popular-list],
+.bw-sidebar [data-ph-featured-list],
+.bw-sidebar [data-ph-archive-list] {
+  display: grid;
+  gap: 2px;
+}
